@@ -1,0 +1,12 @@
+no,pertanyaan,diubah,metrik,awal,sesudah,seed
+E1,Apakah neuron manual sama dengan PyTorch?,NumPy vs torch.nn.Linear,MSE contoh 3 baris,0.38,0.38,-
+E2,Apakah scaling memengaruhi MLP?,tanpa scaling -> StandardScaler,MAE validation (kWh),8.775,7.983,42-44
+E3,Apakah riwayat membantu baseline?,RF: kalender -> kalender + riwayat,MAE validation (kWh),11.823,6.436,42
+E4,Seberapa besar MLP yang cukup?,"hidden (32,) -> (64, 32) -> (128, 64)",MAE validation (kWh),8.76,7.983 | 7.929,42-44
+E5,Bagaimana learning rate memengaruhi konvergensi?,"lr 0,001 -> 0,1 | 0,00001",MAE validation (kWh),7.983,8.767 | 12.172,42-44
+E6,Adam atau SGD?,"Adam -> SGD lr 0,001 | SGD lr 0,1",MAE validation (kWh),7.983,11.761 | 8.028,42-44
+E7,Apakah dropout mengurangi overfitting?,"dropout 0 -> 0,2 | 0,5",MAE validation (kWh),7.983,7.637 | 8.447,42-44
+E8,LSTM atau CNN 1D?,LSTM -> CNN 1D,MAE validation (kWh),6.656,7.279,42-44
+E9,Berapa panjang riwayat untuk LSTM?,window 96 -> 16,MAE validation (kWh),6.656,6.793,42-44
+E10,Seberapa menyesatkan split acak?,RF: split kronologis -> acak,MAE validation (kWh),6.436,6.344,42
+E11,Ambang alarm mana yang masuk akal?,RF: ambang prediksi 100% -> 80% P90,precision dan recall validation,"precision 0.58, recall 0.37","precision 0.40, recall 0.70",42

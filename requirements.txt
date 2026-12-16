@@ -1,0 +1,8 @@
+numpy==2.2.6
+pandas==3.0.5
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.9.0
+torch==2.15.0
+notebook
+nbconvert
